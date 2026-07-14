@@ -114,22 +114,22 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col antialiased">
+    <div className="min-h-screen bg-gradient-to-tr from-sky-50 via-white to-sky-100/50 text-slate-800 flex flex-col antialiased">
       {/* Header */}
-      <header className="w-full bg-slate-900/60 backdrop-blur-md border-b border-slate-800/80 px-6 py-4 flex items-center justify-between sticky top-0 z-50">
+      <header className="w-full bg-white/70 backdrop-blur-md border-b border-sky-100/80 px-6 py-4 flex items-center justify-between sticky top-0 z-50">
         <div className="flex items-center gap-3">
-          <div className="w-9 h-9 rounded-lg bg-gradient-to-br from-indigo-500 to-pink-500 flex items-center justify-center shadow-lg shadow-indigo-500/20">
+          <div className="w-9 h-9 rounded-lg bg-gradient-to-br from-sky-400 to-sky-600 flex items-center justify-center shadow-lg shadow-sky-500/20">
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor" className="w-5 h-5 text-white">
               <path strokeLinecap="round" strokeLinejoin="round" d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5" />
             </svg>
           </div>
           <div>
-            <h1 className="font-extrabold text-xl tracking-tight bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">SkyVoucher</h1>
-            <p className="text-[10px] text-slate-400 uppercase tracking-widest font-semibold">Promotion Assign Engine</p>
+            <h1 className="font-extrabold text-xl tracking-tight bg-gradient-to-r from-sky-500 via-sky-600 to-sky-700 bg-clip-text text-transparent">SkyVoucher</h1>
+            <p className="text-[10px] text-sky-600 uppercase tracking-widest font-semibold">Promotion Assign Engine</p>
           </div>
         </div>
-        <div className="flex items-center gap-2 text-xs bg-slate-800/50 border border-slate-700/50 px-3 py-1.5 rounded-full text-slate-300">
-          <span className="h-2 w-2 rounded-full bg-emerald-500 animate-pulse"></span>
+        <div className="flex items-center gap-2 text-xs bg-sky-50 border border-sky-200 px-3 py-1.5 rounded-full text-sky-700 font-medium">
+          <span className="h-2 w-2 rounded-full bg-sky-500 animate-pulse"></span>
           <span>System Active</span>
         </div>
       </header>
@@ -139,10 +139,10 @@ export default function App() {
         {/* Left Column: Form */}
         <section className="lg:col-span-5 space-y-6">
           <div className="glass-card p-6 md:p-8 rounded-2xl relative overflow-hidden">
-            <div className="absolute top-0 right-0 w-24 h-24 bg-indigo-500/5 rounded-full blur-xl"></div>
+            <div className="absolute top-0 right-0 w-24 h-24 bg-sky-500/5 rounded-full blur-xl"></div>
             
-            <h2 className="text-xl font-bold text-slate-100 mb-6 flex items-center gap-2">
-              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor" className="w-5 h-5 text-indigo-400">
+            <h2 className="text-xl font-bold text-slate-800 mb-6 flex items-center gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor" className="w-5 h-5 text-sky-500">
                 <path strokeLinecap="round" strokeLinejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931zm0 0L19.5 7.125M18 14v4.75A2.25 2.25 0 0115.75 21H5.25A2.25 2.25 0 013 18.75V8.25A2.25 2.25 0 015.25 6H10" />
               </svg>
               Flight & Crew Details
@@ -151,7 +151,7 @@ export default function App() {
             <form onSubmit={handleGenerateVouchers} className="space-y-5">
               {/* Crew Name */}
               <div>
-                <label className="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1.5" htmlFor="crewName">Crew Name *</label>
+                <label className="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1.5" htmlFor="crewName">Crew Name *</label>
                 <input
                   id="crewName"
                   name="crewName"
@@ -166,7 +166,7 @@ export default function App() {
 
               {/* Crew ID */}
               <div>
-                <label className="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1.5" htmlFor="crewId">Crew ID *</label>
+                <label className="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1.5" htmlFor="crewId">Crew ID *</label>
                 <input
                   id="crewId"
                   name="crewId"
@@ -182,7 +182,7 @@ export default function App() {
               {/* Flight Number & Date Grid */}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div>
-                  <label className="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1.5" htmlFor="flightNumber">Flight Number *</label>
+                  <label className="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1.5" htmlFor="flightNumber">Flight Number *</label>
                   <input
                     id="flightNumber"
                     name="flightNumber"
@@ -195,8 +195,8 @@ export default function App() {
                   />
                 </div>
                 <div>
-                  <label className="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1.5" htmlFor="flightDate">
-                    Flight Date * <span className="text-[10px] lowercase text-slate-500">(DD-MM-YYYY)</span>
+                  <label className="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1.5" htmlFor="flightDate">
+                    Flight Date * <span className="text-[10px] lowercase text-slate-400">(DD-MM-YYYY)</span>
                   </label>
                   <input
                     id="flightDate"
@@ -205,10 +205,10 @@ export default function App() {
                     required
                     value={formData.flightDate}
                     onChange={handleInputChange}
-                    className="glass-input w-full text-slate-200"
+                    className="glass-input w-full text-slate-800"
                   />
                   {formData.flightDate && (
-                    <span className="text-[10px] text-indigo-400 block mt-1.5 font-medium">
+                    <span className="text-[10px] text-sky-600 block mt-1.5 font-medium">
                       Formatted: {formatDateToDisplay(formData.flightDate)}
                     </span>
                   )}
@@ -217,17 +217,17 @@ export default function App() {
 
               {/* Aircraft Type Dropdown */}
               <div>
-                <label className="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1.5" htmlFor="aircraftType">Aircraft Type *</label>
+                <label className="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1.5" htmlFor="aircraftType">Aircraft Type *</label>
                 <select
                   id="aircraftType"
                   name="aircraftType"
                   value={formData.aircraftType}
                   onChange={handleInputChange}
-                  className="glass-input w-full appearance-none cursor-pointer"
+                  className="glass-input w-full appearance-none cursor-pointer text-slate-800"
                 >
-                  <option value="ATR" className="bg-slate-900">ATR</option>
-                  <option value="Airbus 320" className="bg-slate-900">Airbus 320</option>
-                  <option value="Boeing 737 Max" className="bg-slate-900">Boeing 737 Max</option>
+                  <option value="ATR" className="bg-white text-slate-800">ATR</option>
+                  <option value="Airbus 320" className="bg-white text-slate-800">Airbus 320</option>
+                  <option value="Boeing 737 Max" className="bg-white text-slate-800">Boeing 737 Max</option>
                 </select>
               </div>
 
@@ -236,8 +236,8 @@ export default function App() {
                 type="submit"
                 disabled={loading}
                 className={`
-                  w-full mt-4 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 hover:from-indigo-600 hover:to-pink-600
-                  text-white font-bold py-3.5 px-6 rounded-xl shadow-lg shadow-indigo-500/20 active:scale-[0.98] transition-all duration-150
+                  w-full mt-4 bg-gradient-to-r from-sky-400 to-sky-600 hover:from-sky-500 hover:to-sky-700
+                  text-white font-bold py-3.5 px-6 rounded-xl shadow-lg shadow-sky-500/10 active:scale-[0.98] transition-all duration-150
                   flex items-center justify-center gap-2
                   ${loading ? 'opacity-70 cursor-not-allowed' : ''}
                 `}
@@ -264,13 +264,13 @@ export default function App() {
 
           {/* Alert messages */}
           {error && (
-            <div className="bg-red-500/10 border border-red-500/30 rounded-xl p-4 flex gap-3 text-red-300 items-start shadow-md animate-fade-in">
-              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor" className="w-5 h-5 flex-shrink-0 mt-0.5">
+            <div className="bg-red-50 border border-red-200 rounded-xl p-4 flex gap-3 text-red-700 items-start shadow-sm animate-fade-in">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor" className="w-5 h-5 flex-shrink-0 mt-0.5 text-red-500">
                 <path strokeLinecap="round" strokeLinejoin="round" d="M12 9v3.75m9-.75a9 9 0 11-18 0 9 9 0 0118 0zm-9 3.75h.008v.008H12v-.008z" />
               </svg>
               <div>
                 <h4 className="font-bold text-sm">Action Failed</h4>
-                <p className="text-xs text-red-300/95 mt-0.5">{error}</p>
+                <p className="text-xs text-red-600 mt-0.5">{error}</p>
               </div>
             </div>
           )}
@@ -282,8 +282,8 @@ export default function App() {
             <div className="space-y-6 animate-scale-in">
               {/* Seat Boarding Tickets Layout */}
               <div>
-                <h3 className="text-lg font-bold text-slate-200 mb-4 flex items-center gap-2">
-                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor" className="w-5 h-5 text-pink-400">
+                <h3 className="text-lg font-bold text-slate-800 mb-4 flex items-center gap-2">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor" className="w-5 h-5 text-sky-500">
                     <path strokeLinecap="round" strokeLinejoin="round" d="M16.5 6v.75m0 3v.75m0 3v.75m0 3V18m-9-5.25h5.25M6 6h10.5a2.25 2.25 0 012.25 2.25v9a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 17.25v-9A2.25 2.25 0 016 6z" />
                   </svg>
                   Assigned Seat Tickets
@@ -294,11 +294,11 @@ export default function App() {
                     <div 
                       key={seat}
                       style={{ animationDelay: `${index * 150}ms` }}
-                      className="glass-card ticket-edge rounded-xl overflow-hidden relative border-t-4 border-indigo-500 animate-slide-up"
+                      className="glass-card ticket-edge rounded-xl overflow-hidden relative border-t-4 border-sky-500 animate-slide-up"
                     >
                       {/* Ticket header */}
-                      <div className="bg-slate-900/60 px-4 py-3 flex justify-between items-center border-b border-slate-800/40">
-                        <span className="text-[10px] font-bold text-indigo-400 uppercase tracking-widest">BOARDING VOUCHER</span>
+                      <div className="bg-sky-50/50 px-4 py-3 flex justify-between items-center border-b border-sky-100/50">
+                        <span className="text-[10px] font-bold text-sky-600 uppercase tracking-widest">BOARDING VOUCHER</span>
                         <span className="text-[10px] font-semibold text-slate-400">#{index + 1}</span>
                       </div>
                       
@@ -306,24 +306,24 @@ export default function App() {
                       <div className="p-4 flex flex-col justify-between h-36">
                         <div className="flex justify-between items-start">
                           <div>
-                            <span className="text-[8px] font-bold text-slate-500 uppercase tracking-wider">FLIGHT</span>
-                            <div className="font-bold text-slate-200 text-sm leading-tight">{lastAssignedInfo.flightNumber}</div>
+                            <span className="text-[8px] font-bold text-slate-400 uppercase tracking-wider">FLIGHT</span>
+                            <div className="font-bold text-slate-700 text-sm leading-tight">{lastAssignedInfo.flightNumber}</div>
                           </div>
                           <div className="text-right">
-                            <span className="text-[8px] font-bold text-slate-500 uppercase tracking-wider">DATE</span>
-                            <div className="font-semibold text-slate-200 text-xs leading-tight">{formatDateToDisplay(lastAssignedInfo.flightDate)}</div>
+                            <span className="text-[8px] font-bold text-slate-400 uppercase tracking-wider">DATE</span>
+                            <div className="font-semibold text-slate-700 text-xs leading-tight">{formatDateToDisplay(lastAssignedInfo.flightDate)}</div>
                           </div>
                         </div>
 
-                        <div className="flex items-center justify-between border-t border-dashed border-slate-800/80 pt-3 mt-2">
+                        <div className="flex items-center justify-between border-t border-dashed border-sky-100 pt-3 mt-2">
                           <div>
-                            <span className="text-[8px] font-bold text-slate-500 uppercase tracking-wider">ASSIGNED SEAT</span>
-                            <div className="text-3xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-pink-400 leading-none mt-1">
+                            <span className="text-[8px] font-bold text-slate-400 uppercase tracking-wider">ASSIGNED SEAT</span>
+                            <div className="text-3xl font-extrabold text-sky-600 leading-none mt-1">
                               {seat}
                             </div>
                           </div>
-                          <div className="w-10 h-10 rounded-full bg-slate-950/40 border border-slate-800 flex items-center justify-center">
-                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5 text-pink-400/80">
+                          <div className="w-10 h-10 rounded-full bg-sky-50 border border-sky-100 flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5 text-sky-500">
                               <path strokeLinecap="round" strokeLinejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0112 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 01-3.296-1.043 3.745 3.745 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.746 3.746 0 013.296-1.043A3.746 3.746 0 0112 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.746 3.746 0 011.043 3.296A3.745 3.745 0 0121 12z" />
                             </svg>
                           </div>
@@ -338,8 +338,8 @@ export default function App() {
 
           {/* Visual Seat Chart Panel */}
           <div className="glass-card p-6 md:p-8 rounded-2xl">
-            <h3 className="text-lg font-bold text-slate-200 mb-6 flex items-center gap-2">
-              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor" className="w-5 h-5 text-indigo-400">
+            <h3 className="text-lg font-bold text-slate-800 mb-6 flex items-center gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor" className="w-5 h-5 text-sky-500">
                 <path strokeLinecap="round" strokeLinejoin="round" d="M12.75 19.5v-.75a7.5 7.5 0 00-7.5-7.5H4.5m0-3h.75m0 3h.75m0 3h.75m0 3V18m0-9V5.25A2.25 2.25 0 016.75 3h10.5a2.25 2.25 0 012.25 2.25V9" />
               </svg>
               Seating Chart Visualizer
@@ -354,7 +354,7 @@ export default function App() {
       </main>
 
       {/* Footer */}
-      <footer className="w-full text-center py-6 border-t border-slate-900 bg-slate-950 text-xs text-slate-500">
+      <footer className="w-full text-center py-6 border-t border-sky-100 bg-white/40 text-xs text-slate-400 mt-auto">
         © {new Date().getFullYear()} SkyVoucher. Powered by React + PHP Laravel.
       </footer>
     </div>

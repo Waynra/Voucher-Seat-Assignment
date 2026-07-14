@@ -2,6 +2,7 @@
 node_modules/
 backend/vendor/
 frontend/node_modules/
+learning_guide.md
 
 # Laravel specific
 backend/.env

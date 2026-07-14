@@ -67,7 +67,7 @@ class VoucherController extends Controller
                 'seat3'         => $seats[2],
             ]);
 
-            return new VoucherResource($voucher);
+            return (new VoucherResource($voucher))->response()->setStatusCode(200);
 
         } catch (QueryException $e) {
             // Catch concurrent unique index violation at the database level

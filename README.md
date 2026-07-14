@@ -25,11 +25,13 @@ project/
 ## Option 1: Local Development Setup
 
 ### Prerequisites
+
 - **PHP 8.2+** (with SQLite extension enabled)
 - **Composer** (v2+)
 - **Node.js** (v18+) & **npm**
 
 ### Step 1: Backend Setup (Laravel)
+
 1. Navigate to the backend folder:
    ```bash
    cd backend
@@ -71,6 +73,7 @@ project/
    The backend will be running on `http://localhost:8000`.
 
 ### Step 2: Frontend Setup (React)
+
 1. Open a new terminal and navigate to the frontend folder:
    ```bash
    cd frontend
@@ -87,7 +90,7 @@ project/
 
 ---
 
-## Option 2: Docker Setup (Bonus Point)
+## Option 2: Docker Setup
 
 A `docker-compose.yml` file is provided to start the entire environment automatically.
 

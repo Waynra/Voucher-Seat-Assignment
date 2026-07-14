@@ -20,8 +20,8 @@
 }
 
 body {
-  background-color: #030712; /* Slate-950 */
-  color: #f8fafc; /* Slate-50 */
+  background: linear-gradient(135deg, #f0f9ff 0%, #ffffff 100%);
+  color: #0f172a; /* Slate-900 */
   min-height: 100vh;
   font-family: 'Outfit', 'Inter', system-ui, -apple-system, sans-serif;
   -webkit-font-smoothing: antialiased;
@@ -34,47 +34,47 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-  background: rgba(15, 23, 42, 0.4); /* Slate-900 40% */
+  background: rgba(224, 242, 254, 0.5); /* Sky-100 50% */
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(148, 163, 184, 0.2); /* Slate-400 20% */
+  background: rgba(14, 165, 233, 0.25); /* Sky-500 25% */
   border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(148, 163, 184, 0.4); /* Slate-400 40% */
+  background: rgba(14, 165, 233, 0.45); /* Sky-500 45% */
 }
 
-/* Premium UI elements */
+/* Premium UI elements for light sky-blue & white theme */
 .glass-panel {
-  background: rgba(15, 23, 42, 0.45);
+  background: rgba(255, 255, 255, 0.75);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(14, 165, 233, 0.12);
 }
 
 .glass-card {
-  background: rgba(30, 41, 59, 0.4);
+  background: rgba(255, 255, 255, 0.9);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.05);
-  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5), 0 10px 10px -5px rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(14, 165, 233, 0.15);
+  box-shadow: 0 10px 30px -5px rgba(14, 165, 233, 0.08), 0 4px 6px -2px rgba(14, 165, 233, 0.03);
 }
 
 .glass-input {
-  background: rgba(3, 7, 18, 0.6);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #ffffff;
+  border: 1px solid rgba(14, 165, 233, 0.2);
   border-radius: 0.75rem;
   padding: 0.75rem 1rem;
-  color: #f1f5f9;
+  color: #0f172a;
   outline: none;
   transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .glass-input:focus {
-  border-color: rgba(99, 102, 241, 0.8); /* Indigo-500 */
-  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+  border-color: rgba(14, 165, 233, 0.8); /* Sky-500 */
+  box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.15);
 }
 
 /* Ticket/Boarding Pass style */
@@ -87,7 +87,7 @@ body {
   position: absolute;
   width: 20px;
   height: 20px;
-  background-color: #030712; /* Matches bg */
+  background-color: #f0f9ff; /* Matches soft sky bg of page */
   border-radius: 50%;
   top: 50%;
   transform: translateY(-50%);
@@ -96,10 +96,10 @@ body {
 
 .ticket-edge::before {
   left: -10px;
-  box-shadow: inset -3px 0 0 0 rgba(255, 255, 255, 0.05);
+  box-shadow: inset -3px 0 0 0 rgba(14, 165, 233, 0.1);
 }
 
 .ticket-edge::after {
   right: -10px;
-  box-shadow: inset 3px 0 0 0 rgba(255, 255, 255, 0.05);
+  box-shadow: inset 3px 0 0 0 rgba(14, 165, 233, 0.1);
 }
